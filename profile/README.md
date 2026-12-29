@@ -32,8 +32,6 @@ Shared corpora and metadata use `<medium>_<artifact>_<source>` prefixes (`tv_cap
 [Commercial detection in TV captions (`tv_ads`)](https://github.com/notnews/tv_ads),
 [Evidence behind news claims (`sourcerer`)](https://github.com/notnews/sourcerer),
 [NYT corpus extraction](https://github.com/notnews/nyt_corpus_extractor),
-[News classification from URLs](https://github.com/notnews/news_url_classifier),
-[Journalist data](https://github.com/notnews/journalist_data),
 [NYT API example in R](https://github.com/notnews/nyt_civil_rights)
 
 🪶 **Hard and soft news**:
